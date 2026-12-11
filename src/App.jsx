@@ -30,10 +30,11 @@ const eventDetails = {
   mapAddress: "VENUE NAME, CITY, STATE, NIGERIA",
 
   // Replace with your Google Drive programme link.
-  programmeLink: "https://drive.google.com/",
+  programmeLink:
+    "https://drive.google.com/file/d/1xnr4f0qo2zdQKnfRaX3tJa7owp3XRn_O/view",
 
   // We'll connect this to the menu website later.
-  menuLink: "#menu-coming-soon",
+  menuLink: "https://iamnumbrd0010.github.io/event-dining/",
 
   // Optional venue coordinates can be used later
   // if you want to link directly to a precise location.
@@ -115,10 +116,12 @@ function App() {
     eventDetails.mapAddress
   )}&output=embed`;
 
-  const isMenuAvailable = eventDetails.menuLink !== "#menu-coming-soon";
+  const isMenuAvailable =
+    eventDetails.menuLink !== "https://iamnumbrd0010.github.io/event-dining/";
 
   const isProgrammeAvailable =
-    eventDetails.programmeLink !== "https://drive.google.com/";
+    eventDetails.programmeLink !==
+    "https://drive.google.com/file/d/1xnr4f0qo2zdQKnfRaX3tJa7owp3XRn_O/view";
 
   return (
     <div className="website">
@@ -139,8 +142,10 @@ function App() {
           <a href="#celebration">Celebration</a>
           <a href="#details">Event Details</a>
           <a href="#location">Location</a>
-          <a href="#menu">Menu</a>
-          <a href="#programme">Programme</a>
+          <a href="https://iamnumbrd0010.github.io/event-dining/">Menu</a>
+          <a href="https://drive.google.com/file/d/1xnr4f0qo2zdQKnfRaX3tJa7owp3XRn_O/view">
+            Programme
+          </a>
         </nav>
 
         <a href="#details" className="nav-button">
